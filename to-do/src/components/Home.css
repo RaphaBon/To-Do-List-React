@@ -1,0 +1,54 @@
+/* Lista */
+.list {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.list p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+}
+
+/* Botão */
+.square {
+  width: 15px;
+  height: 15px;
+  border: 1px solid rgb(255, 255, 255);
+  background-color: transparent;
+  border-radius: 3px;
+  transition: background-color 0.4s;
+  cursor: pointer;
+}
+
+.square:hover {
+  background-color: rgb(48, 48, 48);
+}
+
+/* Estados dos elementos */
+.completed {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+.square.active {
+  background-color: rgba(0, 98, 255, 0.8);
+}
+
+/* Form*/
+.addTask{
+    padding: 20px;
+}
+
+.addTask input{
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+.addTask input:focus {
+  outline: none;
+  box-shadow: none;
+}

@@ -1,0 +1,30 @@
+html, body{
+  height: 100%;
+}
+
+body{
+  margin: 0;
+  border: 0;
+  background-image: linear-gradient(to bottom, rgb(21, 21, 21) 10%, rgb(49, 50, 49) 140%);
+  font-family: Helvetica, sans-serif;
+  color: white;
+}
+
+button{
+  padding: 7px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  background-color: rgb(61, 129, 22);
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.4s;
+}
+
+button:hover{
+  opacity: 0.8;
+}
+
+button:active{
+  transform: translateY(2px);
+}
